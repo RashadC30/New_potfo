@@ -179,7 +179,7 @@ const Hero = () => {
             className="flex flex-wrap gap-4 sm:gap-5 mt-2 sm:mt-3 justify-center lg:justify-start"
           >
             <a
-              href="/resume.pdf"
+              href="/resume1.pdf"
               className="px-8 py-4 border-2 border-teal-400/80 text-teal-400 font-bold transition-all
               duration-300 rounded-full hover:scale-105 font-lato text-xs sm:text-sm"
             >
